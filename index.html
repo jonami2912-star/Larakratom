@@ -56,7 +56,6 @@ nav a {
   color: #6b7d73;
 }
 
-/* FOTO LARA */
 .hero img {
   width: 320px;
   border-radius: 20px;
@@ -95,6 +94,20 @@ section {
   box-shadow: 0 5px 15px rgba(0,0,0,0.05);
 }
 
+/* BRANDING */
+.branding {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.branding img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
 /* FEATURES */
 .features {
   display: flex;
@@ -105,6 +118,19 @@ section {
 
 .feature-box {
   width: 250px;
+}
+
+/* FORM */
+form {
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
 }
 
 /* FOOTER */
@@ -136,6 +162,7 @@ footer {
   <nav>
     <a href="#home">Home</a>
     <a href="#products">Products</a>
+    <a href="#branding">Branding</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -150,9 +177,7 @@ footer {
     <a href="#products" class="btn">Explore Products</a>
   </div>
 
-  <!-- FOTO LARA DARI FILE KAMU -->
-
- <img src="./Lara-2.png" alt="LARA">
+  <img src="./Lara-2.png" alt="LARA">
 </section>
 
 <!-- PRODUCTS -->
@@ -178,6 +203,17 @@ footer {
 </div>
 ```
 
+  </div>
+</section>
+
+<!-- BRANDING -->
+
+<section id="branding">
+  <h2>Our Branding</h2>
+  <p>Clean, premium, and professionally crafted identity.</p>
+
+  <div class="branding">
+    <img src="./larabranding.png" alt="LARA Branding">
   </div>
 </section>
 
@@ -223,7 +259,16 @@ footer {
   <h2>Contact Us</h2>
   <p>Email: larakratom@email.com</p>
   <p>WhatsApp: +628xxxxxxx</p>
-  <a class="btn" href="https://wa.me/628xxxxxxxx">Chat WhatsApp</a>
+
+<a class="btn" href="https://wa.me/628xxxxxxxx">Chat WhatsApp</a>
+
+  <h3>Become a Partner</h3>
+  <form>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message"></textarea><br>
+    <button class="btn">Send Inquiry</button>
+  </form>
 </section>
 
 <footer>
